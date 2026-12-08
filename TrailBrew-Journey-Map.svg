@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="720" viewBox="0 0 1500 720">
+<rect width="1500" height="720" fill="#F7F9FC"/>
+<text x="60" y="70" font-family="Arial" font-size="34" font-weight="700" fill="#183B56">TrailBrew Weekend Reset Seeker: Journey Map</text>
+<text x="60" y="105" font-family="Arial" font-size="18" fill="#526575">AI touchpoints rated by evidence discipline</text>
+<line x1="110" y1="300" x2="1390" y2="300" stroke="#A5B4C5" stroke-width="4"/>
+<circle cx="125" cy="300" r="18" fill="#A5B4C5"/>
+<rect x="20" y="160" width="210" height="115" rx="12" fill="#FFFFFF" stroke="#A5B4C5" stroke-width="3"/>
+<text x="125" y="195" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#183B56">Awareness</text>
+<text x="125" y="225" text-anchor="middle" font-family="Arial" font-size="14" fill="#526575">AI Overviews / LLM answers</text>
+<text x="125" y="250" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700" fill="#526575">Emerging</text>
+<circle cx="350" cy="300" r="18" fill="#2D6A4F"/>
+<rect x="245" y="160" width="210" height="115" rx="12" fill="#2D6A4F" stroke="#2D6A4F" stroke-width="3"/>
+<text x="350" y="195" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#FFFFFF">Consideration & planning</text>
+<text x="350" y="225" text-anchor="middle" font-family="Arial" font-size="14" fill="#FFFFFF">AI summaries of options</text>
+<text x="350" y="250" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700" fill="#FFFFFF">Emerging</text>
+<circle cx="575" cy="300" r="18" fill="#A5B4C5"/>
+<rect x="470" y="160" width="210" height="115" rx="12" fill="#FFFFFF" stroke="#A5B4C5" stroke-width="3"/>
+<text x="575" y="195" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#183B56">Purchase</text>
+<text x="575" y="225" text-anchor="middle" font-family="Arial" font-size="14" fill="#526575">AI kit-shopping assistance</text>
+<text x="575" y="250" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700" fill="#526575">Speculative</text>
+<circle cx="800" cy="300" r="18" fill="#A5B4C5"/>
+<rect x="695" y="160" width="210" height="115" rx="12" fill="#FFFFFF" stroke="#A5B4C5" stroke-width="3"/>
+<text x="800" y="195" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#183B56">Use</text>
+<text x="800" y="225" text-anchor="middle" font-family="Arial" font-size="14" fill="#526575">Personalized onboarding</text>
+<text x="800" y="250" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700" fill="#526575">Speculative</text>
+<circle cx="1025" cy="300" r="18" fill="#A5B4C5"/>
+<rect x="920" y="160" width="210" height="115" rx="12" fill="#FFFFFF" stroke="#A5B4C5" stroke-width="3"/>
+<text x="1025" y="195" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#183B56">Retention & repeat</text>
+<text x="1025" y="225" text-anchor="middle" font-family="Arial" font-size="14" fill="#526575">AI reorder prompts</text>
+<text x="1025" y="250" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700" fill="#526575">Speculative</text>
+<circle cx="1250" cy="300" r="18" fill="#A5B4C5"/>
+<rect x="1145" y="160" width="210" height="115" rx="12" fill="#FFFFFF" stroke="#A5B4C5" stroke-width="3"/>
+<text x="1250" y="195" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#183B56">Advocacy</text>
+<text x="1250" y="225" text-anchor="middle" font-family="Arial" font-size="14" fill="#526575">AI review/referral summary</text>
+<text x="1250" y="250" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700" fill="#526575">Speculative</text>
+<rect x="60" y="360" width="1380" height="230" rx="16" fill="#EAF4EF" stroke="#2D6A4F" stroke-width="3"/>
+<text x="90" y="405" font-family="Arial" font-size="24" font-weight="700" fill="#2D6A4F">HIGHEST-IMPACT BARRIER: Consideration and planning</text>
+<text x="90" y="445" font-family="Arial" font-size="18" fill="#183B56">Planning effort, gear uncertainty and decision fatigue stall the customer.</text>
+<text x="90" y="480" font-family="Arial" font-size="18" fill="#183B56">Recommendation: build one beginner-first answer hub for “which kit is enough?” and “where do I begin?”</text>
+<text x="90" y="515" font-family="Arial" font-size="18" fill="#183B56">Make guidance consistent across owned pages and AI-summarizable evidence.</text>
+<rect x="60" y="620" width="1380" height="48" rx="8" fill="#FFFFFF" stroke="#A5B4C5"/>
+<text x="80" y="651" font-family="Arial" font-size="16" fill="#526575">Legend: Emerging = entering AI surfaces; Speculative = hypothesis, not approved for funding | ★ Recommended barrier</text>
+</svg>
